@@ -8,6 +8,9 @@
       content="Sweet Tales by Nimrah creates handcrafted custom cakes, cupcakes, cookies and desserts in Karachi."
     />
     <title>Sweet Tales by Nimrah | Custom Cakes & Desserts in Karachi</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="dns-prefetch" href="//cdn.zanderio.ai" />
+    <link rel="dns-prefetch" href="//api.zanderio.ai" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -634,6 +637,39 @@
     </div>
 
     <script src="js/script.js"></script>
-    <script src="https://cdn.zanderio.ai/widget/loader.js" data-id="wdg_Z2R5Vpsf5NkeFrNj0UW3XCrT" defer></script>
+    <script
+      id="zanderio-widget-loader"
+      src="https://cdn.zanderio.ai/widget/loader.js"
+      data-id="wdg_Z2R5Vpsf5NkeFrNj0UW3XCrT"
+      defer
+    ></script>
+    <script>
+      (function () {
+        const WIDGET_ID = 'wdg_Z2R5Vpsf5NkeFrNj0UW3XCrT';
+        const WIDGET_SRC = 'https://cdn.zanderio.ai/widget/loader.js';
+        let retries = 0;
+        const maxRetries = 3;
+        const primaryScript = document.getElementById('zanderio-widget-loader');
+
+        function retryLoad() {
+          if (document.getElementById('zanderio-widget-host') || retries >= maxRetries) return;
+          retries += 1;
+          window.ZanderioWidgetConfig = { key: WIDGET_ID };
+          setTimeout(() => {
+            if (document.getElementById('zanderio-widget-host')) return;
+            const s = document.createElement('script');
+            s.src = WIDGET_SRC + '?retry=' + retries;
+            s.dataset.id = WIDGET_ID;
+            s.async = true;
+            s.onerror = retryLoad;
+            document.body.appendChild(s);
+          }, retries * 1500);
+        }
+
+        if (primaryScript) {
+          primaryScript.addEventListener('error', retryLoad);
+        }
+      })();
+    </script>
   </body>
 </html>
