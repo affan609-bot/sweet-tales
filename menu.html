@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore handcrafted cakes, cupcakes, desserts and cookies from Sweet Tales by Nimrah."
+    />
+    <title>Menu | Sweet Tales by Nimrah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Main navigation">
+        <a aria-label="Sweet Tales home page" class="brand" href="index.html">
+          <span class="brand-name">Sweet Tales</span>
+          <span class="brand-subtitle">by Nimrah</span>
+        </a>
+
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu">
+          <a href="index.html">Home</a>
+          <a class="active" href="menu.html">Menu</a>
+          <a href="index.html#gallery">Gallery</a>
+          <a href="index.html#custom-order">Custom Cakes</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary nav-mobile-cta" href="contact.html">Order Custom</a>
+        </div>
+
+        <a class="btn btn-primary nav-cta" href="contact.html">Order Custom</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container narrow text-center" data-reveal>
+          <span class="eyebrow accent">Our Menu</span>
+          <h1>Handcrafted Delights</h1>
+          <p>Every item is made fresh to order with premium ingredients and a personal touch.</p>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container">
+          <div class="menu-toolbar" data-reveal>
+            <label class="search-wrap" for="searchInput">
+              <span>Search Menu</span>
+              <div class="search-input-box">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.35-4.35" />
+                </svg>
+                <input
+                  type="search"
+                  id="searchInput"
+                  placeholder="Search chocolate, velvet, cupcakes, cookies..."
+                />
+                <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">
+                  ×
+                </button>
+              </div>
+            </label>
+
+            <div class="filter-group" role="group" aria-label="Filter by category">
+              <button class="filter-btn active" data-filter="all" type="button">All (12)</button>
+              <button class="filter-btn" data-filter="cakes" type="button">Cakes (5)</button>
+              <button class="filter-btn" data-filter="cupcakes" type="button">Cupcakes (3)</button>
+              <button class="filter-btn" data-filter="cookies" type="button">Cookies (2)</button>
+              <button class="filter-btn" data-filter="desserts" type="button">Desserts (2)</button>
+            </div>
+          </div>
+
+          <div class="menu-status-bar">
+            <span id="menuCount">Showing 12 of 12 handcrafted treats</span>
+            <a class="card-link" href="contact.html">Need a custom flavor? →</a>
+          </div>
+
+          <div class="products-grid menu-grid" id="menuGrid">
+            <article class="product-card" data-category="cakes" data-name="Chocolate Truffle Cake">
+              <div class="card-media">
+                <span class="product-tag">Cake</span>
+                <img src="images/products/chocolate-truffle.jpg" alt="Chocolate Truffle Cake" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Chocolate Truffle Cake</span>
+                  <strong>PKR 4,500</strong>
+                </div>
+                <p>Rich dark chocolate ganache layered with premium Belgian chocolate.</p>
+                <div class="product-actions">
+                  <span class="product-servings">2 lbs • Serves 10–12</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Chocolate Truffle Cake"
+                    data-order-price="PKR 4,500"
+                    data-order-img="images/products/chocolate-truffle.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cakes" data-name="Red Velvet Dream">
+              <div class="card-media">
+                <span class="product-tag">Cake</span>
+                <img src="images/products/red-velvet.jpg" alt="Red Velvet Dream" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Red Velvet Dream</span>
+                  <strong>PKR 4,200</strong>
+                </div>
+                <p>Classic red velvet with cream cheese frosting and white chocolate shards.</p>
+                <div class="product-actions">
+                  <span class="product-servings">2 lbs • Serves 10–12</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Red Velvet Dream"
+                    data-order-price="PKR 4,200"
+                    data-order-img="images/products/red-velvet.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cakes" data-name="Fresh Fruit Symphony">
+              <div class="card-media">
+                <span class="product-tag">Cake</span>
+                <img src="images/products/fruit-symphony.jpg" alt="Fresh Fruit Symphony" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Fresh Fruit Symphony</span>
+                  <strong>PKR 3,800</strong>
+                </div>
+                <p>Vanilla sponge layered with fresh seasonal fruits and whipped cream.</p>
+                <div class="product-actions">
+                  <span class="product-servings">2 lbs • Serves 10–12</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Fresh Fruit Symphony"
+                    data-order-price="PKR 3,800"
+                    data-order-img="images/products/fruit-symphony.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cakes" data-name="Ferrero Rocher Delight">
+              <div class="card-media">
+                <span class="product-tag">Cake</span>
+                <img src="images/products/ferrero.jpg" alt="Ferrero Rocher Delight" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Ferrero Rocher Delight</span>
+                  <strong>PKR 4,800</strong>
+                </div>
+                <p>Chocolate hazelnut cake with Ferrero Rocher chunks and Nutella filling.</p>
+                <div class="product-actions">
+                  <span class="product-servings">2 lbs • Serves 10–12</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Ferrero Rocher Delight"
+                    data-order-price="PKR 4,800"
+                    data-order-img="images/products/ferrero.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cupcakes" data-name="Classic Vanilla Cupcakes (6pcs)">
+              <div class="card-media">
+                <span class="product-tag">Cupcakes</span>
+                <img src="images/products/vanilla-cupcakes.jpg" alt="Classic Vanilla Cupcakes" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Classic Vanilla Cupcakes (6pcs)</span>
+                  <strong>PKR 1,200</strong>
+                </div>
+                <p>Fluffy vanilla cupcakes with buttercream frosting and sprinkles.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Box of 6</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Classic Vanilla Cupcakes (6pcs)"
+                    data-order-price="PKR 1,200"
+                    data-order-img="images/products/vanilla-cupcakes.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cupcakes" data-name="Chocolate Fudge Cupcakes (6pcs)">
+              <div class="card-media">
+                <span class="product-tag">Cupcakes</span>
+                <img src="images/products/chocolate-cupcakes.jpg" alt="Chocolate Fudge Cupcakes" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Chocolate Fudge Cupcakes (6pcs)</span>
+                  <strong>PKR 1,300</strong>
+                </div>
+                <p>Rich chocolate cupcakes with velvety ganache frosting.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Box of 6</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Chocolate Fudge Cupcakes (6pcs)"
+                    data-order-price="PKR 1,300"
+                    data-order-img="images/products/chocolate-cupcakes.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cupcakes" data-name="Red Velvet Cupcakes (6pcs)">
+              <div class="card-media">
+                <span class="product-tag">Cupcakes</span>
+                <img src="images/products/red-velvet-cupcakes.jpg" alt="Red Velvet Cupcakes" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Red Velvet Cupcakes (6pcs)</span>
+                  <strong>PKR 1,350</strong>
+                </div>
+                <p>Soft red velvet cupcakes finished with a creamy cheese swirl.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Box of 6</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Red Velvet Cupcakes (6pcs)"
+                    data-order-price="PKR 1,350"
+                    data-order-img="images/products/red-velvet-cupcakes.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cookies" data-name="Chocolate Chip Cookies (12pcs)">
+              <div class="card-media">
+                <span class="product-tag">Cookies</span>
+                <img src="images/products/chocolate-chip-cookies.jpg" alt="Chocolate Chip Cookies" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Chocolate Chip Cookies (12pcs)</span>
+                  <strong>PKR 900</strong>
+                </div>
+                <p>Crispy edges, chewy center and classic buttery goodness.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Box of 12</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Chocolate Chip Cookies (12pcs)"
+                    data-order-price="PKR 900"
+                    data-order-img="images/products/chocolate-chip-cookies.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cookies" data-name="Fudgy Brownies (9pcs)">
+              <div class="card-media">
+                <span class="product-tag">Brownies</span>
+                <img src="images/products/double-choc-brownies.jpg" alt="Fudgy Brownies" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Fudgy Brownies (9pcs)</span>
+                  <strong>PKR 1,100</strong>
+                </div>
+                <p>Dense, rich brownies with a deep chocolate finish and chocolate chunks.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Box of 9</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Fudgy Brownies (9pcs)"
+                    data-order-price="PKR 1,100"
+                    data-order-img="images/products/double-choc-brownies.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="desserts" data-name="Oreo Cheesecake">
+              <div class="card-media">
+                <span class="product-tag">Dessert</span>
+                <img src="images/products/oreo-cheesecake.jpg" alt="Oreo Cheesecake" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Oreo Cheesecake</span>
+                  <strong>PKR 3,500</strong>
+                </div>
+                <p>Silky cream cheese and Oreo perfection in every bite.</p>
+                <div class="product-actions">
+                  <span class="product-servings">8 inch • Serves 8–10</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Oreo Cheesecake"
+                    data-order-price="PKR 3,500"
+                    data-order-img="images/products/oreo-cheesecake.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="desserts" data-name="Tiramisu">
+              <div class="card-media">
+                <span class="product-tag">Dessert</span>
+                <img src="images/products/tiramisu.jpg" alt="Tiramisu" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Tiramisu</span>
+                  <strong>PKR 3,200</strong>
+                </div>
+                <p>Espresso-soaked layers with mascarpone cream and cocoa dust.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Family Tray</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Tiramisu"
+                    data-order-price="PKR 3,200"
+                    data-order-img="images/products/tiramisu.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="cakes" data-name="Custom Theme Cake">
+              <div class="card-media">
+                <span class="product-tag">Custom</span>
+                <img src="images/products/custom-cake.jpg" alt="Custom Theme Cake" />
+              </div>
+              <div class="product-body">
+                <div class="product-meta">
+                  <span>Custom Theme Cake</span>
+                  <strong>PKR 6,000</strong>
+                </div>
+                <p>Fully customized design shaped around your vision and celebration.</p>
+                <div class="product-actions">
+                  <span class="product-servings">Starting at 2.5 lbs</span>
+                  <button
+                    class="btn btn-soft btn-sm"
+                    type="button"
+                    data-order-item="Custom Theme Cake"
+                    data-order-price="PKR 6,000+"
+                    data-order-img="images/products/custom-cake.jpg"
+                  >
+                    Order
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>No treats matched your search</h3>
+            <p>Try another flavor keyword or clear your filters to browse the full collection.</p>
+            <button class="btn btn-primary" id="resetFilters" type="button">Show All Items</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-name">Sweet Tales</span>
+            <span class="brand-subtitle">by Nimrah</span>
+          </a>
+          <p>
+            Handcrafted with love in Karachi. Custom cakes, cupcakes, and desserts for every
+            celebration.
+          </p>
+          <div class="socials">
+            <a href="https://wa.me/923390135761" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href="https://instagram.com/sweettales" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://facebook.com/sweettales" target="_blank" rel="noreferrer">Facebook</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul class="info-list">
+            <li>Karachi, Pakistan</li>
+            <li><a href="tel:+923390135761">0339 0135761</a></li>
+            <li><a href="mailto:hello@sweettales.pk">hello@sweettales.pk</a></li>
+            <li>Mon–Sat: 10:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="info-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Custom Orders</h3>
+          <p>Have a special design in mind? Let’s create something magical together.</p>
+          <a class="text-link" href="contact.html">Get a Quote →</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <div class="container">
+          <p>© 2025 Sweet Tales by Nimrah. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Quick Order Modal -->
+    <div class="modal-backdrop" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalProductTitle">
+      <div class="modal-dialog">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close modal">×</button>
+        <div class="modal-product-header">
+          <img id="modalProductImg" src="" alt="" />
+          <div>
+            <h3 id="modalProductTitle">Product Name</h3>
+            <span class="modal-price" id="modalProductPrice">PKR 0</span>
+          </div>
+        </div>
+        <div class="contact-form">
+          <label>
+            <span>Size / Quantity</span>
+            <select id="modalWeight">
+              <option value="Standard (as listed)">Standard (as listed)</option>
+              <option value="2 lbs">2 lbs</option>
+              <option value="3 lbs">3 lbs</option>
+              <option value="4+ lbs (Multi-tier)">4+ lbs (Multi-tier)</option>
+              <option value="Gift Box (12 pcs)">Gift Box (12 pcs)</option>
+            </select>
+          </label>
+          <label>
+            <span>Occasion</span>
+            <select id="modalOccasion">
+              <option value="Birthday">Birthday</option>
+              <option value="Wedding / Engagement">Wedding / Engagement</option>
+              <option value="Anniversary">Anniversary</option>
+              <option value="Gifting / Dinner">Gifting / Dinner</option>
+            </select>
+          </label>
+          <label>
+            <span>Custom Message / Theme Notes</span>
+            <textarea id="modalNotes" rows="3" placeholder="Color palette, inscription on cake, or delivery time..."></textarea>
+          </label>
+          <div class="form-actions">
+            <a id="modalWhatsappBtn" class="btn btn-primary" href="https://wa.me/923390135761" target="_blank" rel="noreferrer">
+              Order via WhatsApp
+            </a>
+            <a id="modalContactBtn" class="btn btn-secondary" href="contact.html">
+              Send Inquiry Form
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
